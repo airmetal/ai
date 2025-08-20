@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Hat's Value Proposition for Sovereign AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F0F4F8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .flowchart-node {
+            border: 2px solid;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            position: relative;
+        }
+        .flowchart-arrow {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background-color: #4A5568;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-[#00467F] text-white text-center py-12 px-4">
+        <h1 class="text-4xl md:text-5xl font-bold mb-2">The Path to Digital Autonomy</h1>
+        <p class="text-xl md:text-2xl font-light">Red Hat's Value Proposition for Sovereign AI</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="intro" class="text-center max-w-4xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-[#00467F] mb-4">What is Sovereign AI?</h2>
+            <p class="text-lg text-gray-600">Sovereign AI is the capacity for a nation or organization to independently develop, deploy, and govern AI systems. It's a strategic necessity for ensuring digital autonomy, aligning with local values, and maintaining control over critical data and infrastructure.</p>
+        </section>
+
+        <section id="pillars-ai" class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#00467F] mb-8">The Technical Pillars of Sovereign AI</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 text-center">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-2 text-[#A5CC33]">📊</div>
+                    <h3 class="text-xl font-semibold mb-2">Data Sovereignty</h3>
+                    <p class="text-gray-600">Ensuring data remains under national or organizational control, enforcing residency and privacy.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-2 text-[#A5CC33]">⚙️</div>
+                    <h3 class="text-xl font-semibold mb-2">Operational Autonomy</h3>
+                    <p class="text-gray-600">Deploying AI consistently across any environment (on-prem, cloud, edge) without vendor lock-in.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-2 text-[#A5CC33]">📜</div>
+                    <h3 class="text-xl font-semibold mb-2">Regulatory Compliance</h3>
+                    <p class="text-gray-600">Enforcing governance with automated controls and audit-ready transparency from the ground up.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-2 text-[#A5CC33]">🛡️</div>
+                    <h3 class="text-xl font-semibold mb-2">Digital Security & Trust</h3>
+                    <p class="text-gray-600">Incorporating robust, zero-trust security measures by design to protect the entire AI lifecycle.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-2 text-[#A5CC33]">🔄</div>
+                    <h3 class="text-xl font-semibold mb-2">Ecosystem Interoperability</h3>
+                    <p class="text-gray-600">Building on open standards for broad compatibility with diverse hardware and software partners.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="redhat-strategy" class="bg-white p-8 rounded-lg shadow-lg mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#00467F] mb-8">Red Hat's Three-Pillar Strategy</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 border-2 border-[#A5CC33] rounded-lg">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-3">Open Hybrid Cloud Flexibility</h3>
+                    <p>A consistent foundation to deploy AI workloads where data resides—on-prem, in the cloud, or at the edge—reducing complexity and preventing vendor lock-in.</p>
+                </div>
+                <div class="p-6 border-2 border-[#A5CC33] rounded-lg">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-3">Zero Trust Security-by-Design</h3>
+                    <p>Integrating security into every layer of the platform, from the software supply chain to workload execution, ensuring trust and compliance by default.</p>
+                </div>
+                <div class="p-6 border-2 border-[#A5CC33] rounded-lg">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-3">Open Source-driven Innovation</h3>
+                    <p>Curating community-driven innovation into stable, enterprise-ready solutions that offer transparency, broad compatibility, and a pragmatic path to AI autonomy.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="core-portfolio" class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#00467F] mb-8">Red Hat's Core AI Portfolio</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-4">Portfolio Capabilities Breakdown</h3>
+                    <p class="text-gray-600 mb-6">Red Hat provides a layered, cohesive set of products to address the full AI/ML lifecycle. This modular approach allows organizations to adopt AI at any stage of maturity, from foundational infrastructure to full-scale MLOps.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="portfolioChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-4">Enabling AI Application Autonomy</h3>
+                    <p class="text-gray-600 mb-6">Red Hat empowers organizations to build "fit-for-purpose" AI models using their own proprietary data, which is a more pragmatic and cost-effective path to digital autonomy than building models from scratch.</p>
+                    <div class="space-y-6">
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-[#A5CC33]">
+                            <h4 class="font-bold text-lg">InstructLab</h4>
+                            <p>An open-source methodology to fine-tune models with enterprise-relevant data, democratizing AI development.</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-[#A5CC33]">
+                            <h4 class="font-bold text-lg">Retrieval-Augmented Generation (RAG)</h4>
+                            <p>Allows AI to provide answers from an organization's own private documents, keeping sensitive data secure.</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-[#A5CC33]">
+                            <h4 class="font-bold text-lg">LLM-D Initiative</h4>
+                            <p>A collaborative open-source project to make distributed AI inference portable and interoperable across environments.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="zero-trust" class="bg-white p-8 rounded-lg shadow-lg mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#00467F] mb-8">A Closer Look: Zero Trust Security</h2>
+            <p class="text-center max-w-3xl mx-auto text-gray-600 mb-12">Red Hat integrates zero-trust principles throughout the application lifecycle. This is not an add-on, but a foundational element that ensures security is automated, auditable, and enforced by default.</p>
+            <div class="relative flex flex-col items-center">
+                <div class="w-full max-w-4xl">
+                    <div class="flex justify-between items-center mb-8">
+                        <div class="flowchart-node border-[#00467F] bg-[#F0F4F8] w-1/4">
+                            <h4 class="font-bold">Identity</h4>
+                            <p class="text-sm">Verifiable workload identities (ZTWIM)</p>
+                        </div>
+                        <div class="flowchart-node border-[#00467F] bg-[#F0F4F8] w-1/4">
+                            <h4 class="font-bold">Data Protection</h4>
+                            <p class="text-sm">Confidential Containers (TEE)</p>
+                        </div>
+                         <div class="flowchart-node border-[#00467F] bg-[#F0F4F8] w-1/4">
+                            <h4 class="font-bold">Supply Chain</h4>
+                            <p class="text-sm">Image scanning & signing</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-center mb-8">
+                        <div class="w-1/2 h-1 bg-[#A5CC33] rounded-full"></div>
+                    </div>
+                    <div class="flex justify-center mb-8">
+                        <div class="flowchart-node border-[#A5CC33] bg-white w-1/3 shadow-xl">
+                            <h4 class="font-bold text-xl text-[#00467F]">Secure AI Platform</h4>
+                            <p class="text-sm">Policy-as-Code, Network Segmentation, & FIPS Compliance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="case-studies" class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#00467F] mb-8">Real-World Impact</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-4">Linguistic Sovereignty</h3>
+                    <p class="text-gray-600 mb-4">The Basque government used OpenShift to build an AI translation tool for its native language, preserving cultural heritage.</p>
+                    <div class="text-5xl font-bold text-[#A5CC33]">300%</div>
+                    <p class="font-semibold">Increase in usage in 3 years</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-4">Mission-Critical Healthcare</h3>
+                    <p class="text-gray-600 mb-4">The U.S. Dept. of Veterans Affairs built a suicide prevention platform on OpenShift AI, handling highly sensitive patient data securely.</p>
+                    <div class="text-5xl font-bold text-[#A5CC33]">🛡️</div>
+                    <p class="font-semibold">Secure & Compliant MLOps</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-semibold text-[#00467F] mb-4">National Research</h3>
+                    <p class="text-gray-600 mb-4">Lawrence Livermore National Laboratory runs critical AI/ML simulations on Red Hat Enterprise Linux for national security research.</p>
+                    <div class="text-5xl font-bold text-[#A5CC33]">🚀</div>
+                    <p class="font-semibold">High-Performance Computing</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#00467F] text-white text-center py-8 px-4">
+        <h2 class="text-3xl font-bold mb-4">Your Path to Sovereign AI Starts Here</h2>
+        <p class="max-w-3xl mx-auto mb-6">Red Hat provides the control, trust, and flexibility to achieve digital autonomy. By decoupling AI workloads from infrastructure, Red Hat offers a pragmatic and resilient path for governments and enterprises to innovate securely.</p>
+    </footer>
+
+    <script>
+        function wrapLabels(label, maxWidth) {
+            const words = label.split(' ');
+            let lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > maxWidth) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            });
+            lines.push(currentLine.trim());
+            return lines;
+        }
+
+        const portfolioCtx = document.getElementById('portfolioChart').getContext('2d');
+        const portfolioChart = new Chart(portfolioCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Red Hat OpenShift AI', 'Red Hat Enterprise Linux AI', 'Red Hat AI Inference Server'],
+                datasets: [{
+                    label: 'Primary Function',
+                    data: [90, 70, 80],
+                    backgroundColor: ['#A5CC33', '#00A8E8', '#00467F'],
+                    borderColor: ['#A5CC33', '#00A8E8', '#00467F'],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        ticks: {
+                            display: false
+                        },
+                        grid: {
+                            display: false
+                        },
+                         border: {
+                            display: false
+                        }
+                    },
+                    y: {
+                        ticks: {
+                            font: {
+                                size: 14
+                            }
+                        },
+                        grid: {
+                            display: false
+                        },
+                         border: {
+                            display: false
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            },
+                            label: function(context) {
+                                let label = context.dataset.label || '';
+                                if (label) {
+                                    if(context.label === 'Red Hat OpenShift AI') return 'AI/ML Lifecycle Management & MLOps';
+                                    if(context.label === 'Red Hat Enterprise Linux AI') return 'Foundation OS for Training & Inference';
+                                    if(context.label === 'Red Hat AI Inference Server') return 'Optimized Model Serving & Deployment';
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
